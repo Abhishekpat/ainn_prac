@@ -373,18 +373,27 @@ factorial(N,F) :-
 % 6. FAMILY TREE PROGRAM
 % =========================================================
 
-parent(john,mary).
-parent(john,sam).
-parent(mary,alice).
-parent(sam,bob).
+% Facts
 
-male(john).
-male(sam).
-male(bob).
+parent(rajesh, amit).
+parent(rajesh, priya).
 
-female(mary).
-female(alice).
+parent(amit, rohan).
+parent(amit, sneha).
 
+parent(priya, arjun).
+
+
+male(rajesh).
+male(amit).
+male(rohan).
+male(arjun).
+
+female(priya).
+female(sneha).
+
+
+% Rules
 
 father(X,Y) :-
     parent(X,Y),
